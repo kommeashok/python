@@ -1,6 +1,6 @@
 def check_even_odd(num):
     if num % 2 ==0:
-        print("even number")
+        print("ajay number")
     else:
         print("odd number")
 num = int(input("enter number"))
